@@ -1,6 +1,6 @@
 # unslop
 
-Created by Damir Sokolovsky ([@heydamir](https://x.com/heydamir)), who started the [Unslopping series](https://x.com/heydamir/status/2115063463063998736) on X.
+Created by Damir Sokolovsky ([@heydamir](https://x.com/heydamir)), who started the [Unslopping series](https://x.com/heydamir/status/2115063463063998736) on X. More of his work lives at [heydamir.design](https://heydamir.design).
 
 ![A vibecoded dashboard unslopping itself, frame by frame](skills/unslop/references/refs/story-dashboard-frames.webp)
 
@@ -89,7 +89,7 @@ Try it on the two vibecoded screens in [examples](examples).
 
 ## Hire the unslopper
 
-Would rather have a designer do it? Damir unslops one key screen in 3 days, built in your stack, at [heydamir.design/unslop](https://heydamir.design/unslop).
+Would rather have a designer on it? Damir can [review your product](https://heydamir.design/unslop) for $199, with what to fix marked on your screens, a direction and a brief you can paste into Claude or Codex. Or he can [unslop one key screen](https://heydamir.design/unslop) himself in 3 days, built in your stack.
 
 ## License
 
