@@ -89,7 +89,7 @@ Try it on the two vibecoded screens in [examples](examples).
 
 ## Hire the unslopper
 
-Would rather have a designer on it? Damir can [review your product](https://heydamir.design/unslop) for $199, with what to fix marked on your screens, a direction and a brief you can paste into Claude or Codex. Or he can [unslop one key screen](https://heydamir.design/unslop) himself in 3 days, built in your stack.
+Would rather have a designer do it? Damir reviews your product for $199 or unslops one key screen in 3 days, built in your stack, at [heydamir.design/unslop](https://heydamir.design/unslop).
 
 ## License
 
